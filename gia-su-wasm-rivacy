@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách quyền riêng tư - Gia Sư Wasm</title>
+  <style>
+    body {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      color: #111;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 4px; }
+    .date { color: #666; font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { font-size: 1.15rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Chính sách quyền riêng tư - Gia Sư Wasm</h1>
+  <div class="date">Cập nhật: 12/12/2026</div>
+
+  <p>Ứng dụng <strong>Gia Sư Wasm</strong> hỗ trợ học và thực hành WebAssembly. Chúng tôi tôn trọng quyền riêng tư của người dùng.</p>
+
+  <h2>1. Dữ liệu thu thập</h2>
+  <p>Ứng dụng không thu thập, lưu trữ hay chia sẻ thông tin cá nhân của người dùng (như tên, email, số điện thoại, vị trí, danh bạ). Các thao tác và nội dung học tập được xử lý trên thiết bị của bạn.</p>
+
+  <h2>2. Dịch vụ bên thứ ba</h2>
+  <p>Ứng dụng không tích hợp quảng cáo hay trình theo dõi dữ liệu cá nhân. Nếu có báo cáo lỗi ẩn danh từ nền tảng/hệ điều hành, chúng chỉ dùng để cải thiện độ ổn định.</p>
+
+  <h2>3. Quyền riêng tư của trẻ em</h2>
+  <p>Ứng dụng không cố ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi.</p>
+
+  <h2>4. Thay đổi chính sách</h2>
+  <p>Chính sách có thể được cập nhật và đăng trực tiếp trên trang này kèm ngày cập nhật mới.</p>
+
+  <h2>5. Liên hệ</h2>
+  <p>Email hỗ trợ: <a href="mailto: ltuenhi44@gmail.com </a></p>
+</body>
+</html>
